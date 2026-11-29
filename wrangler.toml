@@ -4,7 +4,7 @@ compatibility_date = "2025-11-04"
 keep_vars = true
 
 [kv_namespaces]
-binding = "edgetunnel-kv"			#KV绑定名默认不可修改
+binding = "KV"			#KV绑定名默认不可修改
 id = "da8b4696d4334c099cfcdca44df39e47"				#KV数据库id
 
 [vars]
