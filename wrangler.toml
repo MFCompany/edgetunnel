@@ -9,3 +9,17 @@ id = "da8b4696d4334c099cfcdca44df39e47"				#KV数据库id
 
 [vars]
 ADMIN = "mfcom123"
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
+[observability.traces]
+enabled = false
+head_sampling_rate = 1
+persist = true
+
+[observability.issue_detection]
+enabled = false
